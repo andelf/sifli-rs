@@ -1,0 +1,17 @@
+[workspace]
+members = [
+    "sifli-hal",
+    "sifli-flash-table",
+    "examples/sf32lb52x",
+]
+resolver = "2"
+
+[workspace.package]
+version = "0.1.0"
+authors = ["Your Name <your.email@example.com>"]
+edition = "2024"
+license = "Apache-2.0"
+repository = "https://github.com/OpenSiFli/sifli-rs"
+
+[workspace.dependencies]
+# Add common dependencies here that can be shared across workspace members

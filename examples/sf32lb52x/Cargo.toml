@@ -61,3 +61,6 @@ display-driver = { version = "0.1.0" }
 display-driver-co5300 = { version = "0.1.1"}
 libm = "0.2"
 
+# Touch dependencies
+ft6x36 = { version = "0.6", features = ["defmt"] }
+
